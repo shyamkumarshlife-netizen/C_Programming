@@ -1,2 +1,2 @@
-# Loop_Programs
-This Reposeitory is my own Loops Programs.
+# C Programs
+This Reposeitory is my own c Programs.
